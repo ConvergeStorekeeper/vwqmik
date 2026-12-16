@@ -1,0 +1,8 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# Runtime dependencies of the Python data provider (demo + MT5).
+# Install with: python -m pip install -r provider/requirements.txt
+websockets>=13
+
+# Real MT5 data additionally needs the Windows-only MetaTrader5 package:
+#   python -m pip install MetaTrader5
+# It is intentionally not listed here so demo mode works on every OS.
